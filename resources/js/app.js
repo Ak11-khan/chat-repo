@@ -58,9 +58,9 @@ window.Pusher = require("pusher-js");
 
 window.Echo = new Echo({
     broadcaster: "pusher",
-    key: '5f2c60dc61d0394bd18f',
+    key: process.env.MIX_PUSHER_APP_KEY,
     WsPort:6001,
-    cluster: 'us2',
+    cluster: process.env.MIX_PUSHER_APP_CLUSTER,
     // encrypted: false,
     forceTLS:false,
     disableStats:true

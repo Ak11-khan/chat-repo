@@ -18,20 +18,6 @@ window.axios.defaults.headers.common['X-Requested-With'] = 'XMLHttpRequest';
  */
 
 
-// import Echo from "laravel-echo";
-
-// window.Pusher = require("pusher-js");
-
-// window.Echo = new Echo({
-//     broadcaster: "pusher",
-//     key: '198cf868ccaf0a3ae0d1',
-//     WsPort:6001,
-//     cluster: 'us2',
-//     // encrypted: false,
-//     forceTLS:false,
-//     disableStats:true
-// });
-
 // window.Echo = new Echo({
 //     broadcaster: 'pusher',
 //     key: process.env.MIX_PUSHER_APP_KEY,
